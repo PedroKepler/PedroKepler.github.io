@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pedro Kepler Cardinot — Desenvolvedor .NET</title>
-<meta name="description" content="Pedro Kepler Cardinot, desenvolvedor .NET focado em performance e otimização. BI Engineering Analyst na Accenture Brasil.">
-<meta property="og:title" content="Pedro Kepler Cardinot — Desenvolvedor .NET">
-<meta property="og:description" content="Pedro Kepler Cardinot, desenvolvedor .NET focado em performance e otimização. BI Engineering Analyst na Accenture Brasil.">
+<title>Pedro Kepler Cardinot — Desenvolvimento de Software</title>
+<meta name="description" content="Pedro Kepler Cardinot, desenvolvimento de software com foco em performance e otimização. BI Engineering Analyst na Accenture Brasil.">
+<meta property="og:title" content="Pedro Kepler Cardinot — Desenvolvimento de Software">
+<meta property="og:description" content="Pedro Kepler Cardinot, desenvolvimento de software com foco em performance e otimização. BI Engineering Analyst na Accenture Brasil.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://pedrokepler.github.io/assets/foto.jpg">
 <meta property="og:url" content="https://pedrokepler.github.io/">
@@ -26,6 +26,15 @@ nav a[data-nav]:not(.cta){transition:color .2s,box-shadow .2s}
 nav a[data-nav]:not(.cta):hover{color:#ffffff!important}
 nav a[data-nav][aria-current="page"]:not(.cta){color:#ffffff!important;box-shadow:inset 0 -2px 0 #a100ff}
 nav a.cta[aria-current="page"]{background:#7500c0!important}
+.lang{display:inline-flex;flex:none;border:1px solid rgba(255,255,255,.35)}
+.lang button{font:inherit;font-size:12px;font-weight:600;letter-spacing:.06em;color:rgba(255,255,255,.75);background:transparent;border:0;padding:0 10px;min-height:34px;cursor:pointer;transition:background .2s,color .2s}
+.lang button:hover{color:#ffffff}
+.lang button[aria-pressed="true"]{background:#ffffff;color:#460073}
+[data-cases-list][hidden],[data-case-back][hidden],[data-case][hidden]{display:none!important}
+.case-card:hover .case-cta span{transform:translateX(6px)}.case-cta span{transition:transform .2s}
+a.back span{transition:transform .2s}a.back:hover span{transform:translateX(-4px)}
+.case-card:focus-visible,a.back:focus-visible{outline:3px solid #a100ff;outline-offset:3px}
+@media (max-width:720px){.case-card{min-height:340px!important;padding:24px 20px!important}}
 [data-page][hidden]{display:none!important}
 [data-page]:not([hidden]){animation:pgin .35s ease}
 section[data-page]{min-height:calc(100vh - 68px);min-height:calc(100svh - 68px);box-sizing:border-box}
@@ -35,12 +44,19 @@ section[data-page]{min-height:calc(100vh - 68px);min-height:calc(100svh - 68px);
 
 section,header{scroll-margin-top:68px}
 @media (max-width:720px){
-nav>div{padding:10px 20px!important;flex-wrap:nowrap!important}
-nav>div>div{flex-wrap:nowrap!important;overflow-x:auto;gap:4px 16px!important;font-size:13px!important}
-nav>div>div a{white-space:nowrap}
-nav>div>div{gap:4px 12px!important}
+nav>div{padding:10px 20px!important}
+nav .menu{flex:1;min-width:0;flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;gap:4px 16px!important;font-size:13px!important}
+nav .menu::-webkit-scrollbar{display:none}
+nav .menu a{white-space:nowrap}
+nav .menu{gap:4px 12px!important}
 nav a.cta{padding:10px 12px!important}
-nav>div>a{display:none}
+.lang button{padding:0 8px;min-height:32px}
+nav>div>a{font-size:15px!important}
+nav>div{flex-wrap:wrap!important;gap:2px 12px!important;padding-top:8px!important;padding-bottom:4px!important}
+nav .navr{display:contents!important}
+nav>div>a{order:1}
+nav .lang{order:2}
+nav .menu{order:3;flex:0 0 100%!important}
 header>div,section>div{padding-left:20px!important;padding-right:20px!important}
 section>div{padding-top:64px!important;padding-bottom:64px!important}
 header>div{padding-top:40px!important;padding-bottom:48px!important;gap:32px!important}
@@ -59,13 +75,16 @@ h2{margin-bottom:28px!important}
 <nav aria-label="Seções" style="position:sticky;top:0;z-index:10;background:#090014;border-bottom:1px solid rgba(255,255,255,.12)">
 <div style="max-width:1240px;margin:0 auto;padding:14px 40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px">
 <a href="#inicio" data-nav-home style="color:#ffffff;font-weight:600;letter-spacing:-.02em;font-size:16px">Pedro Kepler Cardinot</a>
-<div style="display:flex;flex-wrap:wrap;gap:4px 24px;font-size:14px;font-weight:500">
+<div class="navr" style="display:flex;align-items:center;gap:8px 28px;min-width:0">
+<div class="menu" style="display:flex;flex-wrap:wrap;gap:4px 24px;font-size:14px;font-weight:500">
 <a href="#inicio" data-nav style="color:rgba(255,255,255,.75);padding:10px 0">Início</a>
 <a href="#sobre" data-nav style="color:rgba(255,255,255,.75);padding:10px 0">Sobre</a>
 <a href="#cases" data-nav style="color:rgba(255,255,255,.75);padding:10px 0">Cases</a>
 <a href="#stack" data-nav style="color:rgba(255,255,255,.75);padding:10px 0">Stack</a>
 <a href="#trajetoria" data-nav style="color:rgba(255,255,255,.75);padding:10px 0">Trajetória</a>
 <a href="#contato" data-nav class="cta" style="color:#ffffff;padding:10px 18px;background:#a100ff">Contato</a>
+</div>
+<div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="pt" aria-pressed="true" title="Português (Brasil)">PT</button><button type="button" data-lang="en" aria-pressed="false" title="English">EN</button></div>
 </div>
 </div>
 </nav>
@@ -75,9 +94,9 @@ h2{margin-bottom:28px!important}
 <div style="flex:999 1 560px;min-width:0">
 <span style="display:block;font-size:12px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.72);margin-bottom:24px">BI Engineering Analyst · Accenture Brasil</span>
 <h1 style="font-size:clamp(40px,5.6vw,72px);font-weight:600;letter-spacing:-.045em;line-height:1;margin-bottom:24px">Pedro Kepler Cardinot</h1>
-<p style="font-size:20px;line-height:1.6;color:rgba(255,255,255,.84);max-width:640px">Desenvolvedor .NET focado em performance e otimização. Encontro gargalos e deixo rotinas críticas mais rápidas em C#, SQL Server e Oracle, sem abrir mão das regras de negócio.</p>
+<p style="font-size:20px;line-height:1.6;color:rgba(255,255,255,.84);max-width:640px">Desenvolvimento de software focado em performance e otimização. Encontro gargalos e deixo rotinas críticas mais rápidas em C#, SQL Server e Oracle, sem abrir mão das regras de negócio.</p>
 <div style="display:flex;flex-wrap:wrap;gap:40px;margin-top:36px">
-<div style="border-top:1px solid rgba(255,255,255,.25);padding-top:14px;min-width:130px"><b style="display:block;font-size:30px;font-weight:600;letter-spacing:-.04em;line-height:1.1">5 anos</b><span style="font-size:14px;color:rgba(255,255,255,.72)">desenvolvendo em .NET</span></div>
+<div style="border-top:1px solid rgba(255,255,255,.25);padding-top:14px;min-width:130px"><b style="display:block;font-size:30px;font-weight:600;letter-spacing:-.04em;line-height:1.1">5 anos</b><span style="font-size:14px;color:rgba(255,255,255,.72)">desenvolvendo software</span></div>
 <div style="border-top:1px solid rgba(255,255,255,.25);padding-top:14px;min-width:130px"><b style="display:block;font-size:30px;font-weight:600;letter-spacing:-.04em;line-height:1.1">1 h → 5 min</b><span style="font-size:14px;color:rgba(255,255,255,.72)">relatório de backlog LATAM</span></div>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:36px">
@@ -108,15 +127,29 @@ h2{margin-bottom:28px!important}
 
 <section id="cases" data-page>
 <div style="max-width:1240px;margin:0 auto;padding:112px 40px">
+<div data-cases-list>
 <span style="display:block;font-size:12px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:#6e6e78;margin-bottom:24px">Cases</span>
-<h2 style="font-size:clamp(34px,4.6vw,56px);font-weight:600;letter-spacing:-.04em;line-height:1.05;margin-bottom:56px">Entregas reconhecidas.</h2>
-
-<div style="display:flex;flex-wrap:wrap;gap:16px;margin:-24px 0 40px">
-<a href="#case-backlog" style="flex:1 1 240px;min-width:0;display:flex;align-items:baseline;gap:14px;padding:18px 22px;background:#f4f4f4;color:#131316"><b style="font-size:28px;font-weight:600;letter-spacing:-.04em;color:#7500c0">91,7%</b><span style="font-size:14px;color:#55555e">menos tempo de execução no SQL Server</span></a>
-<a href="#case-vibecode" style="flex:1 1 240px;min-width:0;display:flex;align-items:baseline;gap:14px;padding:18px 22px;background:#f4f4f4;color:#131316"><b style="font-size:28px;font-weight:600;letter-spacing:-.04em;color:#7500c0">R$ 0</b><span style="font-size:14px;color:#55555e">de custo extra para levar ferramentas à produção</span></a>
+<h2 style="font-size:clamp(34px,4.6vw,56px);font-weight:600;letter-spacing:-.04em;line-height:1.05;margin-bottom:48px">Entregas reconhecidas.</h2>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<a class="lift case-card" href="#case-backlog" style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:24px;justify-content:space-between;min-height:400px;padding:36px;color:#ffffff;background:#460073;background-image:linear-gradient(135deg,#460073 0%,#7500c0 52%,#a100ff 100%)">
+<div><span style="display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-bottom:16px">01 · Prion Software</span>
+<h3 style="font-size:clamp(24px,2.6vw,32px);font-weight:600;letter-spacing:-.03em;line-height:1.15;margin-bottom:20px">Otimização de Performance e Refatoração de Stored Procedure SQL Server</h3>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span style="padding:4px 12px;background:rgba(255,255,255,.16);font-size:13px">SQL Server</span><span style="padding:4px 12px;background:rgba(255,255,255,.16);font-size:13px">T-SQL</span><span style="padding:4px 12px;background:rgba(255,255,255,.16);font-size:13px">Performance</span></div></div>
+<div><b style="display:block;font-size:clamp(44px,5vw,64px);font-weight:600;letter-spacing:-.05em;line-height:1;white-space:nowrap">91,7%</b><span style="font-size:15px;color:rgba(255,255,255,.82)">menos tempo de execução no SQL Server</span>
+<span class="case-cta" style="display:flex;align-items:center;gap:10px;margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.3);font-weight:600;font-size:15px">Ver detalhes <span aria-hidden="true">→</span></span></div>
+</a>
+<a class="lift case-card" href="#case-vibecode" style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:24px;justify-content:space-between;min-height:400px;padding:36px;color:#ffffff;background:#09000f;background-image:radial-gradient(70% 80% at 90% 10%, rgba(161,0,255,.38) 0%, transparent 70%)">
+<div><span style="display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-bottom:16px">02 · Accenture</span>
+<h3 style="font-size:clamp(24px,2.6vw,32px);font-weight:600;letter-spacing:-.03em;line-height:1.15;margin-bottom:20px">Implementações de Vibe Code dentro de uma aplicação Windows Forms</h3>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span style="padding:4px 12px;background:rgba(255,255,255,.12);font-size:13px">C# .NET 8</span><span style="padding:4px 12px;background:rgba(255,255,255,.12);font-size:13px">Oracle 19c</span><span style="padding:4px 12px;background:rgba(255,255,255,.12);font-size:13px">IA generativa</span></div></div>
+<div><b style="display:block;font-size:clamp(44px,5vw,64px);font-weight:600;letter-spacing:-.05em;line-height:1;white-space:nowrap">R$ 0</b><span style="font-size:15px;color:rgba(255,255,255,.82)">de custo adicional para o cliente</span>
+<span class="case-cta" style="display:flex;align-items:center;gap:10px;margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.3);font-weight:600;font-size:15px">Ver detalhes <span aria-hidden="true">→</span></span></div>
+</a>
 </div>
+</div>
+<div data-case-back hidden style="margin-bottom:24px"><a class="back" href="#cases" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;color:#131316;font-weight:600;font-size:16px"><span aria-hidden="true">←</span> Voltar aos cases</a></div>
 
-<article id="case-backlog" style="background:#460073;background-image:linear-gradient(135deg,#460073 0%,#7500c0 52%,#a100ff 100%);color:#ffffff;padding:40px;display:flex;flex-direction:column;gap:32px">
+<article id="case-backlog" data-case style="background:#460073;background-image:linear-gradient(135deg,#460073 0%,#7500c0 52%,#a100ff 100%);color:#ffffff;padding:40px;display:flex;flex-direction:column;gap:32px">
 <div style="max-width:900px">
 <span style="display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.78);margin-bottom:14px">01 · Prion Software</span>
 <h3 style="font-size:clamp(26px,2.8vw,34px);font-weight:600;letter-spacing:-.035em;line-height:1.12;margin-bottom:16px">Otimização de Performance e Refatoração de Stored Procedure SQL Server</h3>
@@ -172,7 +205,7 @@ h2{margin-bottom:28px!important}
 </div>
 </article>
 
-<article id="case-vibecode" style="margin-top:24px;background:#09000f;background-image:radial-gradient(60% 80% at 90% 10%, rgba(161,0,255,.3) 0%, transparent 70%);color:#ffffff;padding:40px;display:flex;flex-wrap:wrap;gap:40px;align-items:stretch">
+<article id="case-vibecode" data-case style="background:#09000f;background-image:radial-gradient(60% 80% at 90% 10%, rgba(161,0,255,.3) 0%, transparent 70%);color:#ffffff;padding:40px;display:flex;flex-wrap:wrap;gap:40px;align-items:stretch">
 <div style="flex:1 1 440px;min-width:0">
 <span style="display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:14px">02 · Accenture</span>
 <h3 style="font-size:clamp(26px,2.8vw,34px);font-weight:600;letter-spacing:-.035em;line-height:1.12;margin-bottom:24px">Implementações de Vibe Code dentro de uma aplicação Windows Forms</h3>
@@ -238,13 +271,12 @@ h2{margin-bottom:28px!important}
 <div style="flex:2 1 480px;min-width:0">
 <h3 style="font-size:13px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:#6e6e78;margin:0 0 8px">Experiência</h3>
 <ol style="list-style:none;margin:0;padding:0">
-<li style="display:flex;flex-wrap:wrap;gap:4px 32px;padding:24px 0;border-top:1px solid #dededf"><span style="flex:0 0 170px;font-size:14px;font-weight:600;color:#a100ff;padding-top:3px">mar/2026 – atual</span><div style="flex:1 1 260px"><h3 style="font-size:19px;font-weight:600;letter-spacing:-.02em">Accenture Brasil</h3><p style="font-size:15px;color:#55555e">BI Engineering Analyst (Analista Pleno)</p></div></li>
-<li style="display:flex;flex-wrap:wrap;gap:4px 32px;padding:24px 0;border-top:1px solid #dededf"><span style="flex:0 0 170px;font-size:14px;font-weight:600;color:#a100ff;padding-top:3px">ago/2024 – mar/2026</span><div style="flex:1 1 260px"><h3 style="font-size:19px;font-weight:600;letter-spacing:-.02em">Prion Software</h3><p style="font-size:15px;color:#55555e">Analista de Sistemas · Desenvolvedor Fullstack</p></div></li>
-<li style="display:flex;flex-wrap:wrap;gap:4px 32px;padding:24px 0;border-top:1px solid #dededf"><span style="flex:0 0 170px;font-size:14px;font-weight:600;color:#a100ff;padding-top:3px">mai/2022 – jul/2024</span><div style="flex:1 1 260px"><h3 style="font-size:19px;font-weight:600;letter-spacing:-.02em">HeadThink Soluções</h3><p style="font-size:15px;color:#55555e">Programador de Sistemas III</p></div></li>
-<li style="display:flex;flex-wrap:wrap;gap:4px 32px;padding:24px 0;border-top:1px solid #dededf;border-bottom:1px solid #dededf"><span style="flex:0 0 170px;font-size:14px;font-weight:600;color:#a100ff;padding-top:3px">nov/2021 – abr/2022</span><div style="flex:1 1 260px"><h3 style="font-size:19px;font-weight:600;letter-spacing:-.02em">HeadThink Soluções</h3><p style="font-size:15px;color:#55555e">Estagiário de Desenvolvimento</p></div></li>
+<li style="display:flex;flex-wrap:wrap;gap:12px 32px;padding:28px 0;border-top:1px solid #dededf"><span style="flex:0 0 170px;font-size:14px;font-weight:600;color:#a100ff;padding-top:4px">mar/2026 – atual</span><div style="flex:1 1 260px;min-width:0;display:flex;gap:16px;align-items:flex-start"><img src="assets/accenture.png" alt="Logo Accenture" style="width:56px;height:56px;flex:none;object-fit:cover;display:block;box-shadow:0 0 0 1px #dededf"><div><h3 style="font-size:19px;font-weight:600;letter-spacing:-.02em">Accenture Brasil</h3><p style="font-size:15px;color:#55555e">BI Engineering Analyst (Analista Pleno)</p></div></div></li>
+<li style="display:flex;flex-wrap:wrap;gap:12px 32px;padding:28px 0;border-top:1px solid #dededf"><span style="flex:0 0 170px;font-size:14px;font-weight:600;color:#a100ff;padding-top:4px">ago/2024 – mar/2026</span><div style="flex:1 1 260px;min-width:0;display:flex;gap:16px;align-items:flex-start"><img src="assets/prion.png" alt="Logo Prion Software" style="width:56px;height:56px;flex:none;object-fit:cover;display:block;box-shadow:0 0 0 1px #dededf"><div><h3 style="font-size:19px;font-weight:600;letter-spacing:-.02em">Prion Software</h3><p style="font-size:15px;color:#55555e">Analista de Sistemas · Desenvolvedor Fullstack</p></div></div></li>
+<li style="display:flex;flex-wrap:wrap;gap:12px 32px;padding:28px 0;border-top:1px solid #dededf;border-bottom:1px solid #dededf"><span style="flex:0 0 170px;font-size:14px;font-weight:600;color:#a100ff;padding-top:4px">nov/2021 – jul/2024</span><div style="flex:1 1 260px;min-width:0;display:flex;gap:16px;align-items:flex-start"><img src="assets/headthink.png" alt="Logo HeadThink" style="width:56px;height:56px;flex:none;object-fit:cover;display:block;box-shadow:0 0 0 1px #dededf"><div style="min-width:0"><h3 style="font-size:19px;font-weight:600;letter-spacing:-.02em">HeadThink Soluções</h3><p style="font-size:15px;color:#55555e;margin-bottom:18px">De estagiário a Programador III</p><ol style="list-style:none;margin:0;padding:0;position:relative"><span aria-hidden="true" style="position:absolute;left:4px;top:10px;bottom:28px;width:2px;background:#d3b3f5"></span><li style="position:relative;padding:0 0 18px 22px;margin:0"><span aria-hidden="true" style="position:absolute;left:0;top:7px;width:9px;height:9px;background:#a100ff;border:2px solid #a100ff;box-sizing:border-box"></span><b style="display:block;font-size:16px;font-weight:600;color:#131316">Programador de Sistemas III</b><span style="font-size:13px;color:#6e6e78">mai/2024 – jul/2024</span></li><li style="position:relative;padding:0 0 18px 22px;margin:0"><span aria-hidden="true" style="position:absolute;left:0;top:7px;width:9px;height:9px;background:#ffffff;border:2px solid #a100ff;box-sizing:border-box"></span><b style="display:block;font-size:16px;font-weight:600;color:#131316">Programador de Sistemas II</b><span style="font-size:13px;color:#6e6e78">fev/2024 – abr/2024</span></li><li style="position:relative;padding:0 0 18px 22px;margin:0"><span aria-hidden="true" style="position:absolute;left:0;top:7px;width:9px;height:9px;background:#ffffff;border:2px solid #a100ff;box-sizing:border-box"></span><b style="display:block;font-size:16px;font-weight:600;color:#131316">Programador de Sistemas I</b><span style="font-size:13px;color:#6e6e78">jun/2022 – jan/2024</span></li><li style="position:relative;padding:0 0 18px 22px;margin:0"><span aria-hidden="true" style="position:absolute;left:0;top:7px;width:9px;height:9px;background:#ffffff;border:2px solid #a100ff;box-sizing:border-box"></span><b style="display:block;font-size:16px;font-weight:600;color:#131316">Estagiário de Desenvolvimento</b><span style="font-size:13px;color:#6e6e78">nov/2021 – jun/2022</span></li></ol></div></div></li>
 </ol>
 </div>
-<div style="margin-top:64px;padding-top:24px;border-top:1px solid #dededf;display:flex;justify-content:flex-end"><a class="next" href="#contato" style="color:#131316;font-weight:600;font-size:16px;display:inline-flex;align-items:center;gap:10px;min-height:48px">Próximo: Contato <span aria-hidden="true">→</span></a></div>
+<div style="flex:1 1 100%;margin-top:16px;padding-top:24px;border-top:1px solid #dededf;display:flex;justify-content:flex-end"><a class="next" href="#contato" style="color:#131316;font-weight:600;font-size:16px;display:inline-flex;align-items:center;gap:10px;min-height:48px">Próximo: Contato <span aria-hidden="true">→</span></a></div>
 </div>
 </section>
 
@@ -277,11 +309,18 @@ h2{margin-bottom:28px!important}
 var pages=[].slice.call(document.querySelectorAll('[data-page]'));
 var ids=pages.map(function(p){return p.id});
 var links=[].slice.call(document.querySelectorAll('a[data-nav]'));
+var current=null;
+function refreshTitle(){var t=current&&current.querySelector('h1,h2');document.title=(t&&current.id!=='inicio'?t.textContent.trim()+' · ':'')+'Pedro Kepler Cardinot'}
+window.__refreshTitle=refreshTitle;
 function show(hash,first){
   var id=(hash||'').replace('#','');
   var el=id?document.getElementById(id):null;
   var page=el?(el.hasAttribute('data-page')?el:el.closest('[data-page]')):null;
+  var CASES={'case-backlog':1,'case-vibecode':1},isCase=!!(CASES[id]&&page);
   if(!page){page=document.getElementById('inicio');el=page;}
+  if(isCase){el=page}
+  var cl=document.querySelector('[data-cases-list]');
+  if(cl){cl.hidden=isCase;document.querySelector('[data-case-back]').hidden=!isCase;[].forEach.call(document.querySelectorAll('[data-case]'),function(c){c.hidden=!(isCase&&c.id===id)})}
   pages.forEach(function(p){p.hidden=(p!==page)});
   links.forEach(function(a){
     var on=a.getAttribute('href')==='#'+page.id;
@@ -289,11 +328,54 @@ function show(hash,first){
     else a.removeAttribute('aria-current');
   });
   if(el&&el!==page){setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'start'})},60)}
-  else if(!first){window.scrollTo(0,0)}
-  var t=page.querySelector('h1,h2');document.title=(t&&page.id!=='inicio'?t.textContent.trim()+' · ':'')+'Pedro Kepler Cardinot';
+  else if(!first||isCase){window.scrollTo(0,0)}
+  current=page;refreshTitle();
 }
 window.addEventListener('hashchange',function(){show(location.hash)});
 show(location.hash,true);
+})();
+</script>
+<script>
+(function(){
+var D={"Início": "Home", "Sobre": "About", "Cases": "Cases", "Trajetória": "Career", "Contato": "Contact", "BI Engineering Analyst · Accenture Brasil": "BI Engineering Analyst · Accenture Brazil", "Desenvolvimento de software focado em performance e otimização. Encontro gargalos e deixo rotinas críticas mais rápidas em C#, SQL Server e Oracle, sem abrir mão das regras de negócio.": "Software development focused on performance and optimization. I find bottlenecks and make critical routines faster in C#, SQL Server and Oracle, without compromising business rules.", "5 anos": "5 years", "desenvolvendo software": "building software", "1 h → 5 min": "1 h → 5 min", "relatório de backlog LATAM": "LATAM backlog report", "Ver cases": "View cases", "Do requisito à produção.": "From requirement to production.", "Sou desenvolvedor em um time da Accenture que cuida da plataforma de operações de faturamento de um grande cliente de telecom. Atuo das regras de negócio e telas à modelagem do banco, com integração de sistemas, tratamento de dados e suporte à produção.": "I'm a developer on an Accenture team that looks after the billing operations platform of a large telecom client. I work from business rules and screens to database modeling, with systems integration, data handling and production support.", "Sou um dos aprovadores das alterações em produção e respondo pela segurança dessas mudanças. Trabalho direto com a área de negócio: traduzo requisitos em entregas e valido os resultados com quem usa.": "I'm one of the approvers of production changes and I'm accountable for their safety. I work directly with the business area: I turn requirements into deliverables and validate the results with the people who use them.", "Antes da Accenture, foram mais de quatro anos entre a HeadThink e a Prion Software com C#/.NET, APIs REST e SQL Server, em sustentação, evolução e performance de sistemas corporativos legados e de grande escala.": "Before Accenture, I spent over four years at HeadThink and Prion Software working with C#/.NET, REST APIs and SQL Server, on support, evolution and performance of legacy and large-scale enterprise systems.", "Próximo: Cases": "Next: Cases", "Próximo: Stack": "Next: Stack", "Próximo: Trajetória": "Next: Career", "Próximo: Contato": "Next: Contact", "Entregas reconhecidas.": "Recognized deliveries.", "91,7%": "91.7%", "menos tempo de execução no SQL Server": "less execution time in SQL Server", "de custo extra para levar ferramentas à produção": "of extra cost to bring tools to production", "Otimização de Performance e Refatoração de Stored Procedure SQL Server": "Performance Optimization and Refactoring of a SQL Server Stored Procedure", "Banco de dados": "Database", "Análise e otimização de uma rotina de processamento de pedidos e faturamento, com foco na redução de operações desnecessárias, melhoria de consultas, utilização de índices e refatoração de cursores para operações em lote.": "Analysis and optimization of an order processing and billing routine, focused on cutting unnecessary operations, improving queries, using indexes and refactoring cursors into batch operations.", "Problema": "Problem", "Baixa performance no processamento de pedidos e faturamento": "Poor performance in order processing and billing", "A Stored Procedure apresentava gargalos de desempenho devido ao processamento de grandes volumes de dados, consultas repetitivas, utilização de cursores aninhados e operações individuais de atualização.": "The stored procedure had performance bottlenecks caused by large data volumes, repetitive queries, nested cursors and row-by-row update operations.", "O processamento do relatório levava aproximadamente 1 hora para ser concluído, impactando diretamente a produtividade da equipe que dependia dessas informações diariamente.": "The report took about 1 hour to complete, directly hurting the productivity of the team that relied on this information every day.", "Solução": "Solution", "Refatoração e otimização de consultas SQL": "Refactoring and optimization of SQL queries", "Análise da Stored Procedure para identificação de gargalos de performance.": "Analysis of the stored procedure to identify performance bottlenecks.", "Otimização de filtros e consultas SQL.": "Optimization of filters and SQL queries.", "Reestruturação da utilização de tabelas temporárias.": "Restructuring of how temporary tables are used.", "Criação de índices não clusterizados para otimizar buscas e relacionamentos.": "Creation of non-clustered indexes to speed up lookups and joins.", "Refatoração de operações com cursores, priorizando operações em lote (Set-Based Operations).": "Refactoring of cursor-based operations, favoring set-based (batch) operations.", "Preservação das regras de negócio e da consistência das informações retornadas.": "Business rules and the consistency of the returned data were preserved.", "Resultado": "Result", "Redução de 91,7% no tempo de execução": "91.7% reduction in execution time", "Redução do tempo de processamento de aproximadamente 60 minutos para apenas 5 minutos.": "Processing time cut from roughly 60 minutes to just 5 minutes.", "Melhoria significativa na disponibilidade das informações para a equipe usuária do relatório.": "Significant improvement in how quickly information reaches the report's users.", "Ganho de produtividade e redução do tempo de espera nas atividades operacionais.": "Productivity gains and less waiting time in day-to-day operations.", "Reconhecimento pelo resultado, incluindo elogio do Diretor de TI do cliente e feedbacks positivos de diversos usuários que utilizavam o relatório diariamente.": "Recognized for the result, including praise from the client's IT Director and positive feedback from many users who relied on the report daily.", "Impacto alcançado": "Impact achieved", "Tempo anterior": "Previous time", "Tempo otimizado": "Optimized time", "Redução no tempo": "Time reduction", "Mais rápido": "Faster", "★ Reconhecimento do Diretor de TI do cliente e dos usuários do relatório.": "★ Recognized by the client's IT Director and by the report's users.", "Implementações de Vibe Code dentro de uma aplicação Windows Forms": "Vibe Code Implementations inside a Windows Forms Application", "A operação criava ferramentas com IA que resolviam o dia a dia, mas rodavam fora do sistema oficial, sem revisão, versionamento nem controle de acesso.": "The operations team built AI-made tools that solved daily needs, but they ran outside the official system, with no review, versioning or access control.", "Implementei essas soluções dentro de uma aplicação segura do ecossistema do cliente. Criei duas skills: uma para criar ferramentas já no padrão, outra para integrar as existentes.": "I implemented these solutions inside a secure application in the client's ecosystem. I created two skills: one to build new tools to the standard, another to integrate existing ones.", "Ferramentas da operação em produção com governança, sem nenhum custo além do que o cliente já tinha com a aplicação.": "Operations tools in production with governance, at no cost beyond what the client already paid for the application.", "IA generativa": "Generative AI", "ORIGEM": "ORIGIN", "Ferramenta feita com IA pela operação": "Tool built with AI by the operations team", "SKILL DE INTEGRAÇÃO": "INTEGRATION SKILL", "DDL com rollback, repositório, serviço, tela e auditoria de segurança e LGPD": "DDL with rollback, repository, service, screen, and security and data-protection (LGPD) audit", "DESTINO": "DESTINATION", "Módulo na aplicação segura, com login e dados no banco": "Module in the secure application, with login and data stored in the database", "de custo adicional para o cliente": "of additional cost to the client", "Com o que eu trabalho.": "What I work with.", "Arquitetura em camadas (DAL/BLL)": "Layered architecture (DAL/BLL)", "Índices e query tuning": "Indexing and query tuning", "Ferramentas e processo": "Tools and process", "IA generativa e skills": "Generative AI and skills", "Sustentação e entrega": "Support and delivery", "Análise de requisitos": "Requirements analysis", "Correção de bugs": "Bug fixing", "Testes e homologação": "Testing and UAT", "Suporte à produção": "Production support", "Documentação técnica": "Technical documentation", "Formação.": "Education.", "Análise e Desenvolvimento de Sistemas": "Systems Analysis and Development", "Estácio · em andamento": "Estácio · in progress", "Técnico em Informática integrado ao Ensino Médio": "Technical Diploma in Computer Science, integrated with High School", "Inglês básico/intermediário": "English: basic/intermediate", "Experiência": "Experience", "mar/2026 – atual": "Mar 2026 – present", "ago/2024 – mar/2026": "Aug 2024 – Mar 2026", "mai/2022 – jul/2024": "May 2022 – Jul 2024", "nov/2021 – abr/2022": "Nov 2021 – Apr 2022", "Accenture Brasil": "Accenture Brazil", "BI Engineering Analyst (Analista Pleno)": "BI Engineering Analyst (Mid-level)", "Analista de Sistemas · Desenvolvedor Fullstack": "Systems Analyst · Full-stack Developer", "Programador de Sistemas III": "Systems Programmer III", "Estagiário de Desenvolvimento": "Development Intern", "Caso tenha interesse, entre em contato.": "If you're interested, get in touch.", "Ou me mande uma mensagem": "Or send me a message", "Nome": "Name", "Mensagem": "Message", "Enviar mensagem": "Send message", "Rio de Janeiro, Brasil": "Rio de Janeiro, Brazil", "nov/2021 – jul/2024": "Nov 2021 – Jul 2024", "mai/2024 – jul/2024": "May 2024 – Jul 2024", "fev/2024 – abr/2024": "Feb 2024 – Apr 2024", "jun/2022 – jan/2024": "Jun 2022 – Jan 2024", "nov/2021 – jun/2022": "Nov 2021 – Jun 2022", "Programador de Sistemas II": "Systems Programmer II", "Programador de Sistemas I": "Systems Programmer I", "De estagiário a Programador III": "From intern to Programmer III", "Ver detalhes": "View details", "Voltar aos cases": "Back to cases"};
+var ATTR={"Seções": "Sections", "Foto de Pedro Kepler Cardinot": "Photo of Pedro Kepler Cardinot", "Logo Accenture": "Accenture logo", "Logo Prion Software": "Prion Software logo", "Logo HeadThink": "HeadThink logo", "Logo Estácio": "Estácio logo", "Logo CEFET-RJ": "CEFET-RJ logo"};
+var META_EN="Pedro Kepler Cardinot, software development focused on performance and optimization. BI Engineering Analyst at Accenture Brazil.";
+var META_PT=document.querySelector('meta[name="description"]').getAttribute('content');
+var ORIG=new WeakMap();
+var lang='pt';
+function norm(x){return x.replace(/\s+/g,' ').trim()}
+function textNodes(){
+  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+    var p=n.parentNode&&n.parentNode.nodeName;
+    return (p==='SCRIPT'||p==='STYLE'||p==='TEXTAREA'||!n.nodeValue.trim())?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}});
+  var a=[],n;while((n=w.nextNode()))a.push(n);return a;
+}
+function apply(l){
+  lang=l;
+  textNodes().forEach(function(n){
+    if(!ORIG.has(n))ORIG.set(n,n.nodeValue);
+    var o=ORIG.get(n),k=norm(o);
+    if(l==='en'&&D[k]!==undefined){n.nodeValue=/^\s*/.exec(o)[0]+D[k]+/\s*$/.exec(o)[0]}else{n.nodeValue=o}
+  });
+  [].forEach.call(document.querySelectorAll('[alt],[aria-label]'),function(e){
+    ['alt','aria-label'].forEach(function(a){
+      if(!e.hasAttribute(a))return;
+      var key='_o_'+a;if(e[key]===undefined)e[key]=e.getAttribute(a);
+      var o=e[key];e.setAttribute(a,(l==='en'&&ATTR[o])?ATTR[o]:o);
+    });
+  });
+  document.querySelector('meta[name="description"]').setAttribute('content',l==='en'?META_EN:META_PT);
+  document.documentElement.lang=l==='en'?'en':'pt-BR';
+  [].forEach.call(document.querySelectorAll('.lang button'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lang')===l?'true':'false')});
+  try{localStorage.setItem('lang',l)}catch(e){}
+  if(window.__refreshTitle)window.__refreshTitle();
+}
+var q=(location.search.match(/[?&]lang=(pt|en)/)||[])[1],saved=null;
+try{saved=localStorage.getItem('lang')}catch(e){}
+var start=q||saved||((navigator.language||'pt').toLowerCase().indexOf('pt')===0?'pt':'en');
+[].forEach.call(document.querySelectorAll('.lang button'),function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-lang'))})});
+window.__setLang=apply;
+if(start!=='pt')apply(start);else document.documentElement.lang='pt-BR';
 })();
 </script>
 </body>
